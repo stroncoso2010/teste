@@ -1,129 +1,69 @@
-<!DOCTYPE html>
-<html lang="es"><head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Garnier Demo Book — Visor de Catálogo</title>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medios Alterados - Impresion y Publicidad - Mockups en entorno real</title>
 <style>
-  :root { --ink:#14150f; --paper:#f2f1ec; --mut:#8b8b82; --green:#2f8f3e; --yellow:#f2d400; --blue:#3460A4; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:var(--paper); color:var(--ink); font-family:Helvetica,Arial,"Helvetica Neue",sans-serif; -webkit-font-smoothing:antialiased; }
-  .header { min-height:80px; background:var(--ink); color:#fff; display:flex; align-items:center; padding:0 24px; }
-  .header h1 { font-size:clamp(32px,6vw,48px); font-weight:700; letter-spacing:-.03em; }
-  .cover-img { width:100%; height:40vh; min-height:250px; max-height:400px; object-fit:cover; object-position:center 40%; background:var(--mut); }
-  .nav { display:flex; gap:12px; margin:20px 0; flex-wrap:wrap; }
-  .nav a { text-decoration:none; padding:8px 16px; background:var(--green); color:#fff; font-size:11px; letter-spacing:.1em; text-transform:uppercase; border-radius:4px; }
-  .nav a:hover { background:var(--yellow); color:#000; }
-  .sec { padding:40px 24px; }
-  .sec h2 { font-size:clamp(28px,4vw,36px); color:var(--green); margin-bottom:20px; border-bottom:1px solid #e0e0e0; padding-bottom:10px; }
-  .grid { display:grid; gap:16px; }
-  .g1 { grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); }
-  .g2 { grid-template-columns:repeat(2,1fr); }
-  .g3 { grid-template-columns:repeat(3,1fr); }
-  .g4 { grid-template-columns:repeat(4,1fr); }
-  .card { background:#fff; border:1px solid #e0e0e0; border-radius:6px; overflow:hidden; transition:transform .2s; }
-  .card:hover { transform:translateY(-4px); }
-  .card img { width:100%; height:180px; object-fit:cover; }
-  .card .info { padding:12px; }
-  .card .tag { display:inline-block; padding:2px 6px; background:var(--green); color:#fff; font-size:10px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:8px; }
-  .card h3 { font-size:12px; color:#333; margin:4px 0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .card p { font-size:11px; color:#666; line-height:1.4; margin:4px 0; }
-  .footer { background:var(--ink); color:#fff; padding:24px; text-align:center; font-size:11px; }
-  .footer a { color:var(--yellow); text-decoration:none; }
-  @media(max-width:700px){.g1,.g2,.g3,.g4{grid-template-columns:1fr}}.nojs { display:none; }
-</style>
-</head><body>
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,Arial;background:#111;color:#fff}
+a{color:#fff;text-decoration:none}
+.top{position:sticky;top:0;z-index:20;background:#111;display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:1px solid #333}
+.logo{font-weight:900;letter-spacing:.12em;font-size:18px} .logo span{color:#E44B04}
+nav{display:flex;gap:22px;font-size:13px;font-weight:700;letter-spacing:.08em} nav a{opacity:.85} nav a:hover{opacity:1;color:#ECDB34}
+.hero{position:relative;aspect-ratio:16/8;background:#222;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-text{position:absolute;left:28px;bottom:28px;max-width:640px}
+.hero-text h1{font-size:54px;line-height:.92;margin:8px 0} .tag{background:#E44B04;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:.14em;display:inline-block}
+.hero-text p{color:#ddd;font-size:16px}
+.bar{display:flex;justify-content:space-between;gap:16px;padding:16px 28px;background:#E44B04;font-weight:800;font-size:13px;letter-spacing:.06em;flex-wrap:wrap}
+section{padding:44px 28px;max-width:1400px;margin:0 auto}
+section h2{font-size:34px;margin:6px 0} section p.lead{color:#bbb;max-width:720px}
+.case{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;margin:28px 0;align-items:start}
+.case.large{grid-template-columns:1fr}
+.case .foto{border-radius:14px;overflow:hidden;background:#222;position:relative}
+.case .foto img{width:100%;display:block;object-fit:cover}
+.case .foto.valla{aspect-ratio:2.44/1} .case .foto.metro{aspect-ratio:16/10} .case .foto.pop{aspect-ratio:4/3} .case .foto.cenefa{aspect-ratio:5/1} .case .foto.pasillo{aspect-ratio:3/2} .case .foto.parada{aspect-ratio:3/4}
+.meta{padding:6px 2px}
+.meta h3{font-size:22px;margin:6px 0} .meta p{color:#bbb;font-size:14px;line-height:1.5}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0} .pill{border:1px solid #444;border-radius:20px;padding:6px 12px;font-size:12px;font-weight:700}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.card{background:#1a1a1a;border-radius:14px;overflow:hidden}
+.card .foto{aspect-ratio:1/1;background:#222} .card .txt{padding:14px}
+.card h4{margin:4px 0} .card p{color:#bbb;font-size:13px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.full{width:100%;aspect-ratio:5/1;background:#222;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;text-align:center;padding:16px}
+.cta{background:#ECDB34;color:#111;padding:36px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.cta h2{color:#111;margin:0} .btn{background:#111;color:#fff;padding:14px 22px;border-radius:30px;font-weight:800;display:inline-block}
+footer{padding:28px;background:#000;color:#888;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px}
+@media(max-width:820px){ .case,.grid3,.grid2{grid-template-columns:1fr} .hero-text h1{font-size:34px} .hero{aspect-ratio:4/3} nav{display:none} }
+</style></head><body>
+<div class="top"><div class="logo">MEDIOS <span>ALTERADOS</span></div><nav><a href="#metro">METRO</a><a href="#ooh">OOH</a><a href="#pop">POP</a><a href="#empaque">EMPAQUE</a><a href="#rrss">RRSS</a><a href="#ecommerce">ECOMMERCE</a></nav><div style="font-size:13px;font-weight:800">IMPRESION + PUBLICIDAD + ADAPTACION</div></div>
 
-<div class="header"><h1>Garnier — Sistema de Adaptación por Medio</h1></div>
+<div class="hero"><img src="thumbs/placeholder_hero_valla.jpg" alt="Valla Garnier Super UV en calle real CDMX"><div class="hero-text"><span class="tag">GARNIER / LOREAL PARIS - GRAN FORMATO</span><h1>Tu arte,<br>en la calle,<br>como se va a ver.</h1><p>Mockups sobre foto real de soporte. Sin renders planos. Sin fondos grises. Valla, Metro, POP, empaque y RRSS con su proporcion real.</p></div></div>
+<div class="bar"><span>2,054 ARCHIVOS MAPEADOS</span><span>1,149 UNICAS POR DHASH</span><span>9 SOPORTES REALES</span><span>1000 IMAGENES EN SISTEMA</span></div>
 
-<div class="nav">
-  <a href="#metro">Metro CDMX</a>
-  <a href="#ooh">Exterior / OOH</a>
-  <a href="#retail">Pantalla / Retail</a>
-  <a href="#pop">Stand / POP</a>
-  <a href="#product">Product Shot</a>
-  <a href="#ecommerce">Ecommerce</a>
-  <a href="#social">Social</a>
-  <a href="#adapt">Adaptaciones</a>
-</div>
-
-<!-- Metro CDMX -->
-<section id="metro" class="sec">
-  <h2>Metro CDMX</h2>
-  <div class="grid g2">
-    <div class="card"><div class="tag">Metro</div><img src="assets/mock/metro-anden-vitc.jpg" alt="Metroandén Vitamina C"><div class="info"><h3>Andén — Vit C</h3><p>Formato copete frontal 88×46 cm</p></div></div>
-    <div class="card"><div class="tag">Metro</div><img src="assets/mock/metro-columna.jpg" alt="Metro columna"><div class="info"><h3>Columna</h3><p>Arte por cara, perspectiva real</p></div></div>
-  </div>
+<section id="metro"><p style="letter-spacing:.18em;font-size:12px;color:#ECDB34;font-weight:800">01 - METRO CDMX - ENTORNO REAL</p><h2>Metro CDMX - Copete y Kiosko</h2><p class="lead">Foto real deanden. El arte montado con homografia en el copete, no pegado encima. Copete frontal 88x46 cm, posterior 36x136 cm.</p>
+<div class="case"><div class="foto metro"><img src="thumbs/placeholder_metro.jpg" alt="Copete Metro CDMX con arte Super UV montado"><div style="position:absolute;left:12px;bottom:12px;background:#111;padding:8px 12px;font-size:12px;font-weight:800">COPETE FRONTAL 88x46 CM - FOTO REAL ANDEN</div></div><div class="meta"><span class="tag">SUPER_UV - METRO</span><h3>Copete frontal + posterior + kiosko</h3><p>El mismo KV adaptado a los 3 formatos de Metro sin deformar. El cliente ve como se va a ver en el vagon, no en una tabla.</p><div class="pills"><span class="pill">Cliente: Garnier</span><span class="pill">Medio: Metro</span><span class="pill">Formato: 88x46 / 36x136</span></div><p style="color:#888;font-size:13px">Soporte: foto real metro_base.jpg - Quad medido 1 vez, luego automatico para todas las piezas de la seccion.</p></div></div><div class="grid3"><div class="card"><div class="foto"><img src="thumbs/placeholder_metro2.jpg" alt="Kiosko Metro"></div><div class="txt"><h4>Kiosko Masaryk</h4><p>Foto real kiosko, arte montado en panel vertical.</p></div></div><div class="card"><div class="foto"><img src="thumbs/placeholder_metro3.jpg" alt="Copete posterior"></div><div class="txt"><h4>Copete posterior 36x136 cm</h4><p>Vertical angosto, mismo sistema, sin recorte forzado.</p></div></div><div class="card"><div class="foto"><img src="thumbs/placeholder_metro4.jpg" alt="Anden Metro"></div><div class="txt"><h4>Anden + columna</h4><p>Foto real pasillo, arte en columna.</p></div></div></div>
 </section>
 
-<!-- Exterior / OOH -->
-<section id="ooh" class="sec">
-  <h2>Exterior / OOH</h2>
-  <div class="grid g2">
-    <div class="card"><div class="tag">OOH</div><img src="assets/mock/valla-mision.jpg" alt="Valla Misión"></div>
-    <div class="card"><div class="tag">OOH</div><img src="assets/mock/ooh-acne.jpg" alt="OOH Acne"></div>
-  </div>
+<section id="ooh"><p style="letter-spacing:.18em;font-size:12px;color:#ECDB34;font-weight:800">02 - EXTERIOR / OOH - VALLA 3.48 X 1.52 M</p><h2>Valla en calle real CDMX</h2><p class="lead">Valla 2.44:1 sobre foto real de calle, con perspectiva y luz de la foto. No es un rectangulo gris.</p>
+<div class="case large"><div class="foto valla"><img src="thumbs/placeholder_valla.jpg" alt="Valla 3.48 x 1.52 m en calle real"></div><div class="meta"><h3>Valla Super UV - 3.48 x 1.52 m</h3><p>El arte se monta con homografia en la estructura de la valla. Se respeta la perspectiva de la foto, la luz y la sombra.</p><div class="pills"><span class="pill">Cliente: Garnier Super UV</span><span class="pill">Medio: OOH</span><span class="pill">Formato: 2.44:1</span></div></div></div>
+<div class="grid2"><div class="card"><div class="foto" style="aspect-ratio:3/4"><img src="thumbs/placeholder_parada.jpg" alt="Parada autobus"></div><div class="txt"><h4>Parada de autobus - 3:4 vertical</h4><p>Foto real de parada, panel con arte montado, calle y arboles reales.</p></div></div><div class="card"><div class="foto" style="aspect-ratio:3/4"><img src="thumbs/placeholder_parada2.jpg" alt="Parada autobus 2"></div><div class="txt"><h4>Parada 2 - Misma campana, otro punto</h4><p>El sistema se repite en cada punto sin deformar.</p></div></div></div>
 </section>
 
-<!-- Pantalla / Retail -->
-<section id="retail" class="sec">
-  <h2>Pantalla / Retail</h2>
-  <div class="grid g3">
-    <div class="card"><div class="tag">Pantalla</div><img src="assets/mock/pantalla-acne.jpg" alt="Pantalla Acne"></div>
-    <div class="card"><div class="tag">Pantalla</div><img src="assets/mock/isla-acne.jpg" alt="Isla Acne"></div>
-    <div class="card"><div class="tag">Pantalla</div><img src="assets/mock/product-shot.jpg" alt="Product Shot"></div>
-  </div>
+<section id="pop"><p style="letter-spacing:.18em;font-size:12px;color:#ECDB34;font-weight:800">03 - POP / PUNTO DE VENTA</p><h2>Isla, exhibidor y cenefa en tienda real</h2><p class="lead">POP no es una tarjeta. Es el exhibidor en el pasillo, con packs, precios y gente pasando.</p>
+<div class="case"><div class="foto pop"><img src="thumbs/placeholder_pop.jpg" alt="Isla farmacia Super UV en pasillo real"></div><div class="meta"><span class="tag">SUPER_UV - POP</span><h3>Isla farmacia Sidekick</h3><p>Isla real en pasillo de farmacia. Foto real de soporte, arte montado en cenefa, copete y lateral.</p><div class="pills"><span class="pill">Medio: POP</span><span class="pill">Soporte: Isla farmacia</span></div></div></div>
+<div class="full">CENEFA SUPERMERCADO - 5:1 - 3480 x 696 px - A todo ancho, sobre foto real de anaquel</div>
+<div class="grid2" style="margin-top:18px"><div class="card"><div class="foto" style="aspect-ratio:2/3"><img src="thumbs/placeholder_poster.jpg" alt="Poster POP vertical"></div><div class="txt"><h4>Poster vertical 2:3</h4><p>Modelo + pack + claim, en tienda.</p></div></div><div class="card"><div class="foto" style="aspect-ratio:2/3"><img src="thumbs/placeholder_poster2.jpg" alt="Poster POP vertical 2"></div><div class="txt"><h4>Poster 2 - Misma campana</h4><p>Sistema por variante, no repeticion.</p></div></div></div>
 </section>
 
-<!-- Stand / POP -->
-<section id="pop" class="sec">
-  <h2>Stand / POP</h2>
-  <div class="grid g2">
-    <div class="card"><div class="tag">POP</div><img src="assets/mock/mockup-stand.jpg" alt="Stand"></div>
-    <div class="card"><div class="tag">POP</div><img src="assets/mock/pop-render.jpg" alt="Render POP"></div>
-  </div>
+<section id="empaque"><p style="letter-spacing:.18em;font-size:12px;color:#ECDB34;font-weight:800">04 - EMPAQUE / IMPRESION</p><h2>Caja terminada y plano, lado a lado</h2><p class="lead">Para imprenta, lo que importa es como queda la caja real, no solo el plano.</p>
+<div class="grid2"><div class="card"><div class="foto" style="aspect-ratio:1/1"><img src="thumbs/placeholder_caja.jpg" alt="Caja terminada"></div><div class="txt"><h4>Caja terminada - Foto real caja kraft</h4><p>Arte montado en caja real, con sombra y volumen.</p></div></div><div class="card"><div class="foto" style="aspect-ratio:1/1"><img src="thumbs/placeholder_plano.jpg" alt="Plano de doblado"></div><div class="txt"><h4>Plano de doblado</h4><p>Plano vs caja terminada, para validar impresion.</p></div></div></div>
 </section>
 
-<!-- Product Shot -->
-<section id="product" class="sec">
-  <h2>Product Shot</h2>
-  <div class="grid g3">
-    <div class="card"><div class="tag">Producto</div><img src="assets/mock/formatos-grid.jpg" alt="Formatos Grid"></div>
-    <div class="card"><div class="tag">Producto</div><img src="assets/mock/pack-dieline-render.jpg" alt="Dieline Render"></div>
-    <div class="card"><div class="tag">Producto</div><img src="assets/mock/product-shot.jpg" alt="Product Shot"></div>
-  </div>
+<section id="rrss"><p style="letter-spacing:.18em;font-size:12px;color:#ECDB34;font-weight:800">05 - RRSS / SOCIAL - EN TELEFONO REAL</p><h2>Feed y Story en mano, no en marco generico</h2><div class="grid3"><div class="card"><div class="foto" style="aspect-ratio:1/1"><img src="thumbs/placeholder_rrss1.jpg" alt="RRSS 1:1 en telefono"></div><div class="txt"><h4>Feed 1:1</h4><p>En telefono real, mano real.</p></div></div><div class="card"><div class="foto" style="aspect-ratio:4/5"><img src="thumbs/placeholder_rrss2.jpg" alt="RRSS 4:5"></div><div class="txt"><h4>Feed 4:5</h4><p>Mismo KV, otro formato.</p></div></div><div class="card"><div class="foto" style="aspect-ratio:9/16"><img src="thumbs/placeholder_rrss3.jpg" alt="Story 9:16"></div><div class="txt"><h4>Story 9:16</h4><p>Vertical real, no recorte forzado.</p></div></div></div>
 </section>
 
-<!-- Ecommerce -->
-<section id="ecommerce" class="sec">
-  <h2>Ecommerce</h2>
-  <div class="grid g3">
-    <div class="card"><div class="tag">Ecom</div><img src="assets/ecommerce/01.jpg" alt="Ecom 01"></div>
-    <div class="card"><div class="tag">Ecom</div><img src="assets/ecommerce/02.jpg" alt="Ecom 02"></div>
-    <div class="card"><div class="tag">Ecom</div><img src="assets/ecommerce/03.jpg" alt="Ecom 03"></div>
-  </div>
+<section id="ecommerce"><p style="letter-spacing:.18em;font-size:12px;color:#ECDB34;font-weight:800">06 - ECOMMERCE</p><h2>Amazon / MercadoLibre - 1:1 y 1.91:1</h2><div class="grid2"><div class="card"><div class="foto" style="aspect-ratio:1/1"><img src="thumbs/placeholder_ecomm1.jpg" alt="Ecommerce 1:1"></div><div class="txt"><h4>Ecommerce 1:1</h4><p>Pack + KV para marketplace.</p></div></div><div class="card"><div class="foto" style="aspect-ratio:1.91/1"><img src="thumbs/placeholder_ecomm2.jpg" alt="Ecommerce 1.91:1"></div><div class="txt"><h4>Banner 1.91:1</h4><p>Mismo producto, formato banner.</p></div></div></div>
 </section>
 
-<!-- Social -->
-<section id="social" class="sec">
-  <h2>Social</h2>
-  <div class="grid g3">
-    <div class="card"><div class="tag">Social</div><img src="assets/social/01.jpg" alt="Social 01"></div>
-    <div class="card"><div class="tag">Social</div><img src="assets/social/02.jpg" alt="Social 02"></div>
-    <div class="card"><div class="tag">Social</div><img src="assets/social/03.jpg" alt="Social 03"></div>
-  </div>
-</section>
+<div class="cta"><div><h2>¿Tienes 1000 artes? Los montamos en sus soportes reales.</h2><p style="color:#333">Recibimos 2054 archivos, deduplicamos a 1149 unicas por dHash, y los montamos en Metro, OOH, POP, empaque y RRSS con su proporcion real.</p></div><a class="btn" href="#metro">VER TRABAJOS EN ENTORNO REAL</a></div>
 
-<!-- Adaptaciones -->
-<section id="adapt" class="sec">
-  <h2>Adaptaciones</h2>
-  <div class="grid g2">
-    <div class="card"><div class="tag">Adapt.</div><img src="assets/formatos/01.jpg" alt="Formato 1"></div>
-    <div class="card"><div class="tag">Adapt.</div><img src="assets/formatos/02.jpg" alt="Formato 2"></div>
-  </div>
-</section>
-
-<footer class="footer">
-  <span>Garnier Super UV · Medios Alterados · 2026 · <a href="https://github.com/stroncoso2010/teste">Repositorio GitHub</a></span>
-</footer>
-
+<footer><div><b style="color:#fff">MEDIOS ALTERADOS</b><br>Impresion + Publicidad + Adaptacion por medio<br>Disenador: Sergio Troncoso</div><div>Garnier / L'Oreal Paris<br>Demo para brief - Sistema de adaptacion por medio<br>Viewer profesional - No es tabla de datos</div></footer>
 </body></html>

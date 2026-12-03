@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garnier Demo Book — Visor de Catálogo</title>
+<style>
+  :root { --ink:#14150f; --paper:#f2f1ec; --mut:#8b8b82; --green:#2f8f3e; --yellow:#f2d400; --blue:#3460A4; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--paper); color:var(--ink); font-family:Helvetica,Arial,"Helvetica Neue",sans-serif; -webkit-font-smoothing:antialiased; }
+  .header { min-height:80px; background:var(--ink); color:#fff; display:flex; align-items:center; padding:0 24px; }
+  .header h1 { font-size:clamp(32px,6vw,48px); font-weight:700; letter-spacing:-.03em; }
+  .cover-img { width:100%; height:40vh; min-height:250px; max-height:400px; object-fit:cover; object-position:center 40%; background:var(--mut); }
+  .nav { display:flex; gap:12px; margin:20px 0; flex-wrap:wrap; }
+  .nav a { text-decoration:none; padding:8px 16px; background:var(--green); color:#fff; font-size:11px; letter-spacing:.1em; text-transform:uppercase; border-radius:4px; }
+  .nav a:hover { background:var(--yellow); color:#000; }
+  .sec { padding:40px 24px; }
+  .sec h2 { font-size:clamp(28px,4vw,36px); color:var(--green); margin-bottom:20px; border-bottom:1px solid #e0e0e0; padding-bottom:10px; }
+  .grid { display:grid; gap:16px; }
+  .g1 { grid-template-columns:repeat(auto-fill, minmax(220px,1fr)); }
+  .g2 { grid-template-columns:repeat(2,1fr); }
+  .g3 { grid-template-columns:repeat(3,1fr); }
+  .g4 { grid-template-columns:repeat(4,1fr); }
+  .card { background:#fff; border:1px solid #e0e0e0; border-radius:6px; overflow:hidden; transition:transform .2s; }
+  .card:hover { transform:translateY(-4px); }
+  .card img { width:100%; height:180px; object-fit:cover; }
+  .card .info { padding:12px; }
+  .card .tag { display:inline-block; padding:2px 6px; background:var(--green); color:#fff; font-size:10px; letter-spacing:.08em; text-transform:uppercase; margin-bottom:8px; }
+  .card h3 { font-size:12px; color:#333; margin:4px 0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .card p { font-size:11px; color:#666; line-height:1.4; margin:4px 0; }
+  .footer { background:var(--ink); color:#fff; padding:24px; text-align:center; font-size:11px; }
+  .footer a { color:var(--yellow); text-decoration:none; }
+  @media(max-width:700px){.g1,.g2,.g3,.g4{grid-template-columns:1fr}}.nojs { display:none; }
+</style>
+</head><body>
+
+<div class="header"><h1>Garnier — Sistema de Adaptación por Medio</h1></div>
+
+<div class="nav">
+  <a href="#metro">Metro CDMX</a>
+  <a href="#ooh">Exterior / OOH</a>
+  <a href="#retail">Pantalla / Retail</a>
+  <a href="#pop">Stand / POP</a>
+  <a href="#product">Product Shot</a>
+  <a href="#ecommerce">Ecommerce</a>
+  <a href="#social">Social</a>
+  <a href="#adapt">Adaptaciones</a>
+</div>
+
+<!-- Metro CDMX -->
+<section id="metro" class="sec">
+  <h2>Metro CDMX</h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">Metro</div><img src="assets/mock/metro-anden-vitc.jpg" alt="Metroandén Vitamina C"><div class="info"><h3>Andén — Vit C</h3><p>Formato copete frontal 88×46 cm</p></div></div>
+    <div class="card"><div class="tag">Metro</div><img src="assets/mock/metro-columna.jpg" alt="Metro columna"><div class="info"><h3>Columna</h3><p>Arte por cara, perspectiva real</p></div></div>
+  </div>
+</section>
+
+<!-- Exterior / OOH -->
+<section id="ooh" class="sec">
+  <h2>Exterior / OOH</h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">OOH</div><img src="assets/mock/valla-mision.jpg" alt="Valla Misión"></div>
+    <div class="card"><div class="tag">OOH</div><img src="assets/mock/ooh-acne.jpg" alt="OOH Acne"></div>
+  </div>
+</section>
+
+<!-- Pantalla / Retail -->
+<section id="retail" class="sec">
+  <h2>Pantalla / Retail</h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">Pantalla</div><img src="assets/mock/pantalla-acne.jpg" alt="Pantalla Acne"></div>
+    <div class="card"><div class="tag">Pantalla</div><img src="assets/mock/isla-acne.jpg" alt="Isla Acne"></div>
+    <div class="card"><div class="tag">Pantalla</div><img src="assets/mock/product-shot.jpg" alt="Product Shot"></div>
+  </div>
+</section>
+
+<!-- Stand / POP -->
+<section id="pop" class="sec">
+  <h2>Stand / POP</h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">POP</div><img src="assets/mock/mockup-stand.jpg" alt="Stand"></div>
+    <div class="card"><div class="tag">POP</div><img src="assets/mock/pop-render.jpg" alt="Render POP"></div>
+  </div>
+</section>
+
+<!-- Product Shot -->
+<section id="product" class="sec">
+  <h2>Product Shot</h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">Producto</div><img src="assets/mock/formatos-grid.jpg" alt="Formatos Grid"></div>
+    <div class="card"><div class="tag">Producto</div><img src="assets/mock/pack-dieline-render.jpg" alt="Dieline Render"></div>
+    <div class="card"><div class="tag">Producto</div><img src="assets/mock/product-shot.jpg" alt="Product Shot"></div>
+  </div>
+</section>
+
+<!-- Ecommerce -->
+<section id="ecommerce" class="sec">
+  <h2>Ecommerce</h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">Ecom</div><img src="assets/ecommerce/01.jpg" alt="Ecom 01"></div>
+    <div class="card"><div class="tag">Ecom</div><img src="assets/ecommerce/02.jpg" alt="Ecom 02"></div>
+    <div class="card"><div class="tag">Ecom</div><img src="assets/ecommerce/03.jpg" alt="Ecom 03"></div>
+  </div>
+</section>
+
+<!-- Social -->
+<section id="social" class="sec">
+  <h2>Social</h2>
+  <div class="grid g3">
+    <div class="card"><div class="tag">Social</div><img src="assets/social/01.jpg" alt="Social 01"></div>
+    <div class="card"><div class="tag">Social</div><img src="assets/social/02.jpg" alt="Social 02"></div>
+    <div class="card"><div class="tag">Social</div><img src="assets/social/03.jpg" alt="Social 03"></div>
+  </div>
+</section>
+
+<!-- Adaptaciones -->
+<section id="adapt" class="sec">
+  <h2>Adaptaciones</h2>
+  <div class="grid g2">
+    <div class="card"><div class="tag">Adapt.</div><img src="assets/formatos/01.jpg" alt="Formato 1"></div>
+    <div class="card"><div class="tag">Adapt.</div><img src="assets/formatos/02.jpg" alt="Formato 2"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>Garnier Super UV · Medios Alterados · 2026 · <a href="https://github.com/stroncoso2010/teste">Repositorio GitHub</a></span>
+</footer>
+
+</body></html>
