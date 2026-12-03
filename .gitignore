@@ -1,0 +1,29 @@
+# Prohibido versionar archivos fuentes originales pesados
+*.ai
+*.psd
+*.psb
+*.aep
+*.zip
+*.pptx
+
+# Si hay PDFs > 100 MB en el repo, ignorarlos (los pequeños de referencia pueden quedar)
+# /PDFs_grandes/
+
+# Generados por los scripts (no hacer commit)
+out_mockups/
+mosaics/
+manifest.json
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Credenciales y auth
+.auth.json
+*.key
+*.token
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
