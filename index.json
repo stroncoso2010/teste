@@ -16,44 +16,44 @@
     },
     "Pantalla / retail": {
       "familias": ["74643132", "1326489", "564589497"],
-      "imagenes": 83 + 56 + 42,
+      "imagenes": 181,
       "pdf": 0,
-      "peso_total_mb": 219900 + 23400 + 9100,
+      "peso_total_mb": 252400,
       "descripcion": "LED en pasillo comercial. Proporciones 16:9."
     },
     "Stand / POP": {
       "familias": ["GR_SKN_040925_RENDER_SIDEKICK_SUPER_UV_MX", "Final"],
-      "imagenes": 9 + 6,
-      "pdf": 2 + 7,
-      "peso_total_mb": 29500 + 176600,
+      "imagenes": 15,
+      "pdf": 5,
+      "peso_total_mb": 206100,
       "descripcion": "Isla farmacia + cenefa/copete/lateral."
     },
     "Product shot": {
       "familias": ["JPG", "JPG.X1500", "ejemplo", "564531231", "5312687"],
-      "imagenes": 12 + 12 + 2 + 8 + 6,
+      "imagenes": 40,
       "pdf": 0,
-      "peso_total_mb": 9900 + 4000 + 3560 + 52300 + 12400,
+      "peso_total_mb": 120660,
       "descripcion": "Recortes PNG con alfa, los 3 SKU de Super UV, sin dieline."
     },
     "Packaging": {
       "familias": ["(raíz)", "FINALES", "Final", "GR_SKN_040925_RENDER_SIDEKICK_SUPER_UV_MX", "ejemplo"],
-      "imagenes": 110 + 6 + 6 + 4 + 2,
-      "pdf": 13 + 3 + 7 + 2 + 0,
-      "peso_total_mb": 1200 + 176600 + 119100 + 29500 + 3560,
+      "imagenes": 135,
+      "pdf": 24,
+      "peso_total_mb": 178320,
       "descripcion": "PDF de cajilla + render. Plano de doblado vs caja terminada."
     },
     "Social": {
       "familias": ["mariana", "1326489", "56578133"],
-      "imagenes": 114 + 56 + 33,
+      "imagenes": 203,
       "pdf": 0,
-      "peso_total_mb": 95400 + 23400 + 8900,
+      "peso_total_mb": 127700,
       "descripcion": "Campañas reales 1:1 / 4:5 / 9:16."
     },
     "Ecommerce": {
       "familias": ["74643132", "assetes", "ENTREGA"],
-      "imagenes": 83 + 122 + 299,
-      "pdf": 2 + 0 + 0,
-      "peso_total_mb": 219900 + 100700 + 3500000,
+      "imagenes": 504,
+      "pdf": 2,
+      "peso_total_mb": 3827000,
       "descripcion": "1.91:1 y 1:1 para Amazon/Meli."
     },
     "Adaptaciones": {
