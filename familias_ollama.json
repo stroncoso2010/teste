@@ -1,0 +1,1446 @@
+{
+ "assetes": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para ropa de vestir en un demo book"
+ },
+ "mariana": {
+  "campana": [
+   "cámara",
+   "fotografía"
+  ],
+  "tipo": [
+   "papel",
+   "mural"
+  ],
+  "uso": [
+   "para mostrar el rostro",
+   "para decorar la casa"
+  ]
+ },
+ "(raiz)": {
+  "campana": [
+   "cascarón",
+   "máscara"
+  ],
+  "tipo": [
+   "piel",
+   "piel",
+   "piel"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "BIFASICA.V2": {
+  "campana": [
+   "carrusel",
+   "fija"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "74643132": {
+  "campana": "ropa deportiva",
+  "tipo": "vestidos y accesorios",
+  "uso": "para vestir en eventos deportivos o para mostrar el estilo del modelo"
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\MODELO METRO EXTERIOR IMPRESION": {
+  "campana": [
+   "biopox",
+   "biobox"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ENTREGA / 0 EDITABLE\\VIDEO": {
+  "campana": [
+   "cámara",
+   "visor"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "1326489": {
+  "campana": "micelar",
+  "tipo": "piel",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\PNG": {
+  "campana": [
+   "micelar",
+   "clasica"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\PNG": {
+  "campana": "micelar salicilico",
+  "tipo": "pieza micelar salicilica",
+  "uso": "para uso en demostraciones de libro de instrucciones"
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\MODELO METRO DIGITAL MASARYK": {
+  "campana": "2-4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "564589497": {
+  "campana": [
+   "1242",
+   "300"
+  ],
+  "tipo": [
+   "que pieza es",
+   "para que sirve en un demo book"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\PNG": {
+  "campana": [
+   "micelar",
+   "bifasica"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\PNG": {
+  "campana": [
+   "micelar",
+   "pureactive"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\PNG": {
+  "campana": [
+   "micelar",
+   "rosa"
+  ],
+  "tipo": [
+   "que pieza es",
+   "para que sirve en un demo book"
+  ],
+  "uso": [
+   "para ajustar toda la neuva lineas micelar / ROSAS/PNG"
+  ]
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\MODELO METRO DIGITAL": {
+  "campana": [
+   "biobox",
+   "metro digital"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "4688646465": {
+  "campana": [
+   "cámara",
+   "visor"
+  ],
+  "tipo": [
+   "para pantallas grandes",
+   "para móviles"
+  ],
+  "uso": [
+   "para mostrar productos en demostraciones digitales"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\PNG": {
+  "raw": "{\n  \"campana\": [\n    \"micelar\",\n    \"vitc\"\n  ],\n  \"tipo\": [\n    \"que pieza es\",\n    \"para que sirve en un demo book\"\n  ],\n  \"uso\": [\n    \"para ajustar toda la neuva lineas micelar / VITC/PNG\",\n    \"10"
+ },
+ "56578133": {
+  "campana": "cámara",
+  "tipo": "fotografía",
+  "uso": "para fotografía en cámara digital con resolución alta"
+ },
+ "ENTREGA / 0 EDITABLE\\INSTAGRAM": {
+  "campana": "2-4 palabras",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "JPG-27112025": {
+  "campana": [
+   "2",
+   "4"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\JPG": {
+  "raw": "{\n  \"campana\": [\n    \"3\",\n    \"4\"\n  ],\n  \"tipo\": [\n    \"que pieza es\",\n    \"que pieza es\",\n    \"que pieza es\",\n    \"que pieza es\",\n    \"que pieza es\",\n    \"que pieza es\",\n    \"que pieza es\",\n    \"que "
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\PNG": {
+  "campana": [
+   "campaña",
+   "publicidad"
+  ],
+  "tipo": [
+   "pieza",
+   "producto"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\MODELO METRO URBANO": {
+  "campana": "biobox",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / 0 EDITABLE\\AMAZON": {
+  "campana": [
+   "cámara",
+   "visor",
+   "luz"
+  ],
+  "tipo": [
+   "papel",
+   "cartón",
+   "plástico"
+  ],
+  "uso": [
+   "para imprimir en revistas",
+   "para mostrar productos",
+   "para ilustraciones de moda"
+  ]
+ },
+ "ENTREGA / 0 EDITABLE\\TIKTOK": {
+  "campana": "cámara",
+  "tipo": "pantalla digital",
+  "uso": "para mostrar contenido en pantallas grandes o móviles"
+ },
+ "2984653": {
+  "campana": [
+   "cámara",
+   "visor"
+  ],
+  "tipo": [
+   "fotografía",
+   "portada",
+   "banner"
+  ],
+  "uso": [
+   "para mostrar productos",
+   "en demostración",
+   "en web",
+   "en tienda online"
+  ]
+ },
+ "V3": {
+  "campana": [
+   "Cámara",
+   "Luz",
+   "Fotografía"
+  ],
+  "tipo": [
+   "Pieza de cámara",
+   "Objeto para fotografía"
+  ],
+  "uso": [
+   "Para capturar momentos en vivo",
+   "En el interior de un edificio",
+   "En una sala de exposiciones"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\JPG": {
+  "campana": [
+   "campaña",
+   "publicidad"
+  ],
+  "tipo": [
+   "piel",
+   "acné",
+   "serum"
+  ],
+  "uso": [
+   "para tratar el acné en la piel"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\PNG": {
+  "campana": [
+   "2",
+   "4"
+  ],
+  "tipo": [
+   "que pieza es",
+   "serum acne",
+   "microlinea"
+  ],
+  "uso": [
+   "para que sirve en un demo book",
+   "para el uso de la línea micelar",
+   "en el uso del serum acne"
+  ]
+ },
+ "ENTREGA / MELI\\0": {
+  "campana": [
+   "cinta",
+   "lápiz"
+  ],
+  "tipo": [
+   "pieza",
+   "máquina"
+  ],
+  "uso": [
+   "para imprimir",
+   "para dibujar"
+  ]
+ },
+ "ENTREGA / INSTAGRAM\\HAIR": {
+  "campana": [
+   "cama",
+   "ropa"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ENTREGA / INSTAGRAM\\SKIN": {
+  "campana": [
+   "cama",
+   "papel"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\MODELO METRO DIGITAL INTERN": {
+  "campana": "biobox",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "56764321": {
+  "campana": [
+   "2",
+   "3"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "64987": {
+  "campana": [
+   "carpa",
+   "trucks"
+  ],
+  "tipo": [
+   "superuv",
+   "garnier"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "9879464": {
+  "campana": [
+   "cámara",
+   "fotografía"
+  ],
+  "tipo": [
+   "estilo",
+   "módulo"
+  ],
+  "uso": [
+   "para mostrar el diseño en un demo book"
+  ]
+ },
+ "1654327": {
+  "campana": "ropa",
+  "tipo": "vestidos",
+  "uso": "para vestir en un demo book"
+ },
+ "63213545": {
+  "campana": [
+   "cámara",
+   "visor",
+   "luz"
+  ],
+  "tipo": [
+   "juego",
+   "decoración",
+   "máquina"
+  ],
+  "uso": [
+   "para juegos",
+   "para decoración",
+   "para máquinas"
+  ]
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\BEBASFONT": {
+  "campana": "2-4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "JPG": {
+  "campana": [
+   "caminata",
+   "mural"
+  ],
+  "tipo": [
+   "piedra",
+   "arcilla"
+  ],
+  "uso": [
+   "para decorar paredes en un demo book"
+  ]
+ },
+ "JPG.X1500": {
+  "campana": "michelar clásica",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / 0 EDITABLE\\HAIR": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "FINALES": {
+  "campana": "4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / 0 EDITABLE\\MELI": {
+  "campana": [
+   "Carpeta",
+   "Entrega"
+  ],
+  "tipo": [
+   "Mesa de trabajo"
+  ],
+  "uso": [
+   "Para una mesa de trabajo en un demo book"
+  ]
+ },
+ "GR_SKN_040925_RENDER_SIDEKICK_SUPER_UV_MX": {
+  "campana": "super",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "564531231": {
+  "campana": [
+   "Carpeta",
+   "Valentines"
+  ],
+  "tipo": [
+   "que pieza es",
+   "para que sirve en un demo book"
+  ],
+  "uso": [
+   "Para que sirve en un demo book"
+  ]
+ },
+ "Final": {
+  "campana": [
+   "carrito",
+   "mxm"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "39654987": {
+  "campana": "mini",
+  "tipo": "minis",
+  "uso": "para demostraciones en el libro"
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\1000 JPG": {
+  "campana": "micelar",
+  "tipo": "clasica",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\1024 JPG": {
+  "campana": "micelar",
+  "tipo": "clasica",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\1200 JPG": {
+  "campana": [
+   "micelar",
+   "clasica"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\1464X600​ JPG": {
+  "campana": "micelar",
+  "tipo": "clásica",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\1500 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\2000 JPG": {
+  "campana": [
+   "micelar",
+   "clásico"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / CLASICA\\800 JPG": {
+  "campana": [
+   "micelar",
+   "clásico"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\1000 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\1024 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\1200 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\1464X600​ JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\1500 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\2000 JPG": {
+  "campana": [
+   "cuerpo",
+   "malla"
+  ],
+  "tipo": [
+   "micelar",
+   "salicilico"
+  ],
+  "uso": [
+   "para crear diseños en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SALICILICO\\800 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "5312687": {
+  "campana": "armada",
+  "tipo": "oferta",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\1000 JPG": {
+  "campana": [
+   "2",
+   "4"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\1024 JPG": {
+  "campana": [
+   "micelar",
+   "bifásico"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\1200 JPG": {
+  "campana": [
+   "micelar",
+   "bifásico"
+  ],
+  "tipo": [
+   "pieza de micelar",
+   "pieza bifásica"
+  ],
+  "uso": [
+   "para crear líneas micelares en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\1464X600​ JPG": {
+  "campana": "micelar bifasica",
+  "tipo": "pieza de micelar bifasica",
+  "uso": "para uso en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\1500 JPG": {
+  "campana": [
+   "2",
+   "4"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\2000 JPG": {
+  "campana": [
+   "micelar",
+   "bifasica"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / BIFASICA\\800 JPG": {
+  "campana": [
+   "1",
+   "2"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\1000 JPG": {
+  "campana": [
+   "micelar",
+   "pureactive"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\1024 JPG": {
+  "campana": [
+   "micelar",
+   "pureactive"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\1200 JPG": {
+  "campana": [
+   "micelar",
+   "pureactive"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\1464X600​ JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\1500 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\2000 JPG": {
+  "campana": [
+   "micelar",
+   "pureactive"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / PUREACTIVE\\800 JPG": {
+  "campana": [
+   "micelar",
+   "pureactive"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\1000 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\1024 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\1200 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\1464X600​ JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\1500 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\2000 JPG": {
+  "campana": [
+   "micelar",
+   "rosa"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / ROSAS\\800 JPG": {
+  "campana": [
+   "micelar",
+   "rosa"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\1000 JPG": {
+  "campana": [
+   "micelar",
+   "vitc"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\1024 JPG": {
+  "campana": [
+   "micelar",
+   "vitc"
+  ],
+  "tipo": [
+   "que pieza es",
+   "microscopica",
+   "estudio celular"
+  ],
+  "uso": [
+   "para que sirve en un demo book",
+   "para visualizar estructuras celulares",
+   "para análisis de células vivas"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\1200 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\1464X600​ JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\1500 JPG": {
+  "campana": "micelar",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\2000 JPG": {
+  "campana": [
+   "micelar",
+   "vitc"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\800 JPG": {
+  "campana": [
+   "micelar",
+   "vitc"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ENTREGA / TIKTOK\\1": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ejemplo": {
+  "campana": [
+   "cámara",
+   "visor"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / -": {
+  "campana": [
+   "biopack",
+   "biobox"
+  ],
+  "tipo": [
+   "que pieza es"
+  ],
+  "uso": [
+   "para que sirve en un demo book"
+  ]
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\100325_garnier_eareno2025_serumacne_bya_dmi_btf_desktop_ecomm_spanish.psd": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\100325_garnier_eareno2025_serumacne_bya_dmi_btf_mobile_ecomm_spanish.psd": {
+  "campana": "2-4 palabras",
+  "tipo": "3-5 palabras",
+  "uso": "8-14 palabras"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\100325_garnier_eareno2025_serumacne_clinicals_dmi_btf_desktop_ecomm_spanish.psd": {
+  "campana": "serum acne",
+  "tipo": "pieza clínica",
+  "uso": "para uso en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\100325_garnier_eareno2025_serumacne_clinicals_dmi_btf_mobile_ecomm_spanish.psd": {
+  "campana": "serum acne",
+  "tipo": "piel acné",
+  "uso": "para tratamiento de la piel con ácido hialurónico y retinol en el caso de un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\120825_Garnier_SERUM_ ACNE_Module1_mobile_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "serum",
+  "tipo": "acne",
+  "uso": "para tratamiento del acné en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.ACNE\\120825_Garnier_SERUM_ACNE_Module1_desktop_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\0220725_Garnier_eareno2025_CreamFPS30_carrousel 3_dmi_btf_mobile_ecomm_spanish.psd": {
+  "campana": "crema",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\0220725_Garnier_eareno2025_CreamFPS30_carrousel 3_dmi_btf_mobile_ecomm_spanish0.psd": {
+  "campana": "crema",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\220725_Garnier_eareno2025_Serum VITC_CAROUSEL 2 DESKTOP_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "serum",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\220725_Garnier_eareno2025_Serum VITC_CAROUSEL 3 MOBILE_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "1-2 palabras",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\220725_Garnier_eareno2025_Serum VITC_MODULE 1 MOBILE_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "2-4 palabras",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\220725_Garnier_eareno2025_Serum VITC_MODULE 1_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "2-4 palabras",
+  "tipo": "3-5 palabras",
+  "uso": "8-14 palabras"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\220725_Garnier_eareno2025_Serum VITC_MODULE 2 DESKTOP_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "1",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / SERUM.VITC\\220725_Garnier_eareno2025_Serum VITC_MODULE 2 MOBILE_DMI_BTF_ecomm_spanish.psd": {
+  "campana": "1-3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ajustar toda la neuva lineas micelar / VITC\\GR-SK-231126-MX-A+.Micelar-VitC_2000x2000px-03.jpg": {
+  "campana": "micelar",
+  "tipo": "pieza de microscopio",
+  "uso": "para análisis de células y estructuras celulares en un demo book"
+ },
+ "ENTREGA / 0 EDITABLE\\gude-2025-11-20.log": {
+  "campana": "cámara",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / 0 EDITABLE\\MAILING.ai": {
+  "campana": "2-4 palabras",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_LINKAD-10_1080x1920.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_LINKAD-11_1080x1080.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_LINKAD-12_1080x1350.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_LINKAD-8_1920x1080.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-13_1500x1500.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-14_1200x1200.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-15_960x1200.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el suelo o en la cama"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-16_960x1200.jpg": {
+  "campana": [
+   "Carpeta",
+   "Entrega"
+  ],
+  "tipo": [
+   "Pieza de tela"
+  ],
+  "uso": [
+   "Para el uso en un demo book"
+  ]
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-17_5000x2617.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-18_1200x628.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-19_960x1200.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestidor o sala de estar"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-20_1200x628.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-21_1080x1080.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el suelo o en la cama"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-22_1080x1080.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-23_1080x1350.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_UBIC-24_1080x1920.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_WEB-25_720x900.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_WEB-26_295x300.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestidor"
+ },
+ "ENTREGA / AMAZON\\SKIN-AMAZON_WEB-27_1920x720.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestidor o sala de estar"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_LINKAD-10_1080x1920.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el hogar o en eventos sociales"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_LINKAD-11_1080x1080.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_LINKAD-12_1080x1350.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_LINKAD-8_1920x1080.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-13_1500x1500.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-14_1200x1200.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-15_960x1200.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-16_960x1200.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-17_5000x2617.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-18_1200x628.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-19_960x1200.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-20_1200x628.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día o la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-21_1080x1080.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-22_1080x1080.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-23_1080x1350.jpg": {
+  "campana": [
+   "cama",
+   "ropa"
+  ],
+  "tipo": [
+   "vestido",
+   "traje"
+  ],
+  "uso": [
+   "para vestir en un demo book"
+  ]
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_UBIC-24_1080x1920.jpg": {
+  "campana": "cama",
+  "tipo": "ropa",
+  "uso": "para vestir en el día y la noche"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_WEB-25_720x900.jpg": {
+  "campana": "cámara",
+  "tipo": "fotografía",
+  "uso": "para fotografía en el hogar"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_WEB-26_295x300.jpg": {
+  "campana": "cámara",
+  "tipo": "fotografía",
+  "uso": "para fotografía en el hogar"
+ },
+ "ENTREGA / HAIR\\HAIR-SINLOGO_WEB-27_1920x720.jpg": {
+  "campana": "cámara",
+  "tipo": "fotografía",
+  "uso": "para fotografía en cámara digital"
+ },
+ "ENTREGA / MAILING\\MAILING_182x39.jpg": {
+  "campana": "cámara",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_203x40.jpg": {
+  "campana": "2-4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_214x39.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_300x121-11.jpg": {
+  "campana": "4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_300x121-12.jpg": {
+  "campana": "4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_600x101.jpg": {
+  "campana": "2-4 palabras",
+  "tipo": "3-5 palabras",
+  "uso": "8-14 palabras"
+ },
+ "ENTREGA / MAILING\\MAILING_600x102.jpg": {
+  "campana": "cámara",
+  "tipo": "fotografía",
+  "uso": "para fotografía en el campo"
+ },
+ "ENTREGA / MAILING\\MAILING_600x76.jpg": {
+  "campana": "2-4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_600x92-01.jpg": {
+  "campana": "4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_600x92-02.jpg": {
+  "campana": "4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_600x990-03.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MAILING\\MAILING_600x990-04.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_LINKAD-10_1080x1920.jpg": {
+  "campana": [
+   "Carpeta",
+   "Entrega"
+  ],
+  "tipo": [
+   "MeliLinkad"
+  ],
+  "uso": [
+   "Para que sirve en un demo book"
+  ]
+ },
+ "ENTREGA / MELI\\SKIN-MELI_LINKAD-11_1080x1080.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_LINKAD-12_1080x1350.jpg": {
+  "campana": "cinta",
+  "tipo": "piel",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_LINKAD-8_1920x1080.jpg": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-13_1500x1500.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-14_1200x1200.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-15_960x1200.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-16_960x1200.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-17_5000x2617.jpg": {
+  "campana": [
+   "Carpeta",
+   "Entrega",
+   "Meli"
+  ],
+  "tipo": [
+   "Pieza",
+   "De piel",
+   "Para muñecas"
+  ],
+  "uso": [
+   "Para que sirve en un demo book",
+   "En una maqueta de muñeca",
+   "Como parte del kit de presentación",
+   "Para mostrar la textura y forma"
+  ]
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-18_1200x628.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-19_960x1200.jpg": {
+  "campana": "máquina",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-20_1200x628.jpg": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-21_1080x1080.jpg": {
+  "campana": [
+   "Carpeta",
+   "Entrega"
+  ],
+  "tipo": [
+   "Meli Skin",
+   "Ubicación"
+  ],
+  "uso": [
+   "Para que sirve en un demo book",
+   "En una entrega de piel para el usuario"
+  ]
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-22_1080x1080.jpg": {
+  "campana": [
+   "Carpeta",
+   "Entrega",
+   "Meli"
+  ],
+  "tipo": [
+   "Pieza",
+   "De piel",
+   "Para muñeca"
+  ],
+  "uso": [
+   "Para que sirve en un demo book",
+   "En una presentación de producto",
+   "Como ilustración para el catálogo",
+   "En la documentación técnica del diseño"
+  ]
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-23_1080x1350.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_UBIC-24_1080x1920.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_WEB-25_720x900.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_WEB-26_295x300.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / MELI\\SKIN-MELI_WEB-27_1920x720.jpg": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en el vestuario"
+ },
+ "ENTREGA / TIKTOK\\SKIN-TIKTOK_TIKTOK-1920x1080-1.jpg": {
+  "campana": "1",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / TIKTOK\\SKIN-TIKTOK_TIKTOK-1920x1080-2 copy.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / TIKTOK\\SKIN-TIKTOK_TIKTOK-1920x1080-2.jpg": {
+  "campana": "2",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / TIKTOK\\SKIN-TIKTOK_TIKTOK-1920x1080-3.jpg": {
+  "campana": "tiktok",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / TIKTOK\\SKIN-TIKTOK_TIKTOK-1920x1080-4.jpg": {
+  "campana": "tiktok",
+  "tipo": "skin-tiktok",
+  "uso": "para que pieza es para que sirve en un demo book"
+ },
+ "ENTREGA / TIKTOK\\SKIN-TIKTOK_TIKTOK-1920x1080-5.jpg": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / VIDEO\\AMZ-VER_1080x1920_6S_MX.mp4": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / VIDEO\\AMZ_HOR_1920X1080_MX.mp4": {
+  "campana": "cámara",
+  "tipo": "videojuego",
+  "uso": "para que se vea el juego en pantalla"
+ },
+ "ENTREGA / VIDEO\\HAIR-VER_1080x1920_6S_MX_1.mp4": {
+  "campana": "corte",
+  "tipo": "papel de seda",
+  "uso": "para cortar y bordar prendas en un demo book"
+ },
+ "ENTREGA / VIDEO\\hair_HOR_1920X1080_MX_1.mp4": {
+  "campana": "ropa",
+  "tipo": "vestido",
+  "uso": "para vestir en un demo book"
+ },
+ "ENTREGA / VIDEO\\MEL-VER_1080x1920_6S_MX.mp4": {
+  "campana": "3",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "ENTREGA / VIDEO\\MEL_HOR_1920X1080_MX.mp4": {
+  "campana": "cámara",
+  "tipo": "videojuego",
+  "uso": "para que se vea el juego en pantalla"
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\LADO 1.png": {
+  "campana": "2-4",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ },
+ "GR_SK_271125_AJUSTE_BIOBOX_MX / ENTREGA\\LADO 2.png": {
+  "campana": "biopack",
+  "tipo": "que pieza es",
+  "uso": "para que sirve en un demo book"
+ }
+}

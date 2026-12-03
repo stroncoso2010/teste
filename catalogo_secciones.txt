@@ -1,0 +1,55 @@
+Catálogo de secciones – DemoLoreal (Resumen rápido)
+
+1. Metro CDMX
+   - Origen: GR_SK_271125_AJUSTE_BIOBOX_MX
+   - Imágenes: 213 | PDF: 3 | Peso: ~3,6 GB
+   - Uso: Andén, columna, pasillo + artes por cara. Escenario de Metro CDMX.
+
+2. Exterior / OOH
+   - Origen: raíz (160625-OHH-*)
+   - Imágenes: 110 | PDF: 13 | Peso: ~1,2 GB
+   - Uso: Valla 3.48 × 1.52 m en contexto urbano.
+
+3. Pantalla / retail
+   - Origen: 74643132, 1326489, 564589497
+   - Imágenes: 181 | PDF: 0 | Peso: ~252 MB
+   - Uso: LED en pasillo comercial. Proporción 16:9.
+
+4. Stand / POP
+   - Origen: GR_SKN_040925_RENDER_SIDEKICK_SUPER_UV_MX + Final
+   - Imágenes: 15 | PDF: 5 | Peso: ~206 MB
+   - Uso: Isla farmacia + cenefa/copete/lateral.
+
+5. Product shot
+   - Origen: JPG, JPG.X1500, ejemplo, 564531231, 5312687
+   - Imágenes: 40 | PDF: 0 | Peso: ~120 MB
+   - Uso: Recortes PNG con alfa, los 3 SKU de Super UV, sin dieline.
+
+6. Packaging
+   - Origen: (raíz) + FINALES + Final + GR_SKN_... + ejemplo
+   - Imágenes: 135 | PDF: 24 | Peso: ~1,78 GB
+   - Uso: PDF de cajilla + render. Plano de doblado vs caja terminada.
+
+7. Social
+   - Origen: mariana, 1326489, 56578133
+   - Imágenes: 203 | PDF: 0 | Peso: ~128 MB
+   - Uso: Campañas reales 1:1 / 4:5 / 9:16 (Instagram, Facebook, TikTok).
+
+8. Ecommerce
+   - Origen: 74643132, assets, ENTREGA
+   - Imágenes: 504 | PDF: 2 | Peso: ~3,8 GB
+   - Uso: 1.91:1 y 1:1 para Amazon / MercadoLibre.
+
+9. Adaptaciones
+   - Origen: ajustar toda la neuva lineas micelar
+   - Imágenes: 631 | PDF: 0 | Peso: ~382 MB
+   - Uso: Una pieza en 5 medidas diferentes.
+
+--- Totales generales ---
+- Archivos totales: 2 054
+- Imágenes totales: 1 809
+- PDF totales: 46
+- Peso total aproximado: 9,8 GB
+- Duplicados detectados por dHash: 660
+
+Este catálogo permite al diseñador conocer rápidamente cuántos y qué recursos hay disponibles por sección, sus proporciones y pesos, antes de iniciar el layout en Behance / ComfyUI.

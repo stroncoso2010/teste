@@ -1,0 +1,66 @@
+{
+ "bloque_1": {
+  "secciones": [
+   "banner principal",
+   "módulos de diseño",
+   "banners web"
+  ],
+  "composicion": [
+   "banner con productos y texto grande",
+   "módulos de diseño mostrando pantallas de tablet y móvil",
+   "banners para página web en laptop"
+  ],
+  "tamano_diseno": "large",
+  "tipografia": "modern",
+  "observaciones": [
+   "texto grande en blanco sobre fondo colorido",
+   "pantallas de diseño con interfaz tipo app visible",
+   "laptop mostrando una imagen y texto"
+  ]
+ },
+ "bloque_2": {
+  "secciones": [
+   "banner",
+   "barras laterales",
+   "texto principal"
+  ],
+  "composicion": [
+   "banner con productos en pantalla central",
+   "barras laterales con texto y logos",
+   "texto principal con tipografía grande"
+  ],
+  "tamano_diseno": "grande",
+  "tipografia": "serif para títulos, sans-serif para textos secundarios",
+  "observaciones": [
+   "el banner tiene un fondo de color sólido",
+   "las barras laterales tienen texto y logos en el lado derecho",
+   "el texto principal es grande y central"
+  ]
+ },
+ "bloque_3": {
+  "raw": "```json\n[\n  {\n    \"secciones\": [\"GARNIER\", \"Fructis\", \"NUEVO\", \"100% DE RIZOS HIDRATADOS, DEFINIDOS ANTI-FRIZZ\"],\n    \"composicion\": [\"Estilo de arcos verdes con texto centralizado en blanco y negro. Dos columnas laterales muestran una mujer con cabello oscuro y una mujer con cabello claro. El fondo"
+ },
+ "bloque_4": {
+  "secciones": [
+   "display",
+   "shelf"
+  ],
+  "composicion": [
+   "display",
+   "shelf"
+  ],
+  "tamano_diseno": "30cm x 45cm",
+  "tipografia": "Nueva tipografía para el display, con texto grande y legible.",
+  "observaciones": [
+   "El display tiene un diseño de pared vertical.",
+   "La composición es una cuadrícula de tres columnas.",
+   "El tamaño del display es 30cm x 45cm."
+  ]
+ },
+ "bloque_5": {
+  "raw": "```json\n[\n  \"secciones\",\n  \"composicion\",\n  \"tamano_diseno\",\n  \"tipografia\",\n  \"observaciones\"\n]\n```"
+ },
+ "sintesis": {
+  "raw": "```json\n[\n  \"El diseño debe ser grande y moderno, utilizando tipografía clara para textos principales.\",\n  \"Las pantallas deben mostrar interfaces tipo app o productos grandes en tablet y móvil.\",\n  \"Los banners web deben tener fondo colorido y texto grande sobre él.\",\n  \"Las imágenes deben ocupar e"
+ }
+}
